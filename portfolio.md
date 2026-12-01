@@ -1,6 +1,6 @@
 # Prateek Budhwar · Portfolio
 
-Earth-observation software engineer and founder of the now launched EO Agent JonaAI. Applicant, M.S. Creative Technology and Design (Social Impact), ATLAS Institute, CU Boulder, Fall 2027.
+Earth-observation software engineer and co-founder (with Himanshu Bhatia) of the now launched EO Agent JonaAI. Applicant, M.S. Creative Technology and Design (Social Impact), ATLAS Institute, CU Boulder, Fall 2027.
 
 ## 1. Now launched EO Agent JonaAI (2025 – present)
 
@@ -10,7 +10,7 @@ An agentic system that turns plain-English questions into visible, executable op
 - **Open-source framework (Apache-2.0):** https://github.com/budprat/JonaAI-OS
 - **Hosted pilot:** https://jonaai.nu-ai.org/ (sign-in required)
 - **Reviewer access:** A reviewer guest login for the JonaAI pilot will be provided here.
-- **Credits:** Prateek Budhwar, founder; Himanshu Bhatia, cofounder.
+- **Credits:** Prateek Budhwar and Himanshu Bhatia, co-founders.
 
 ## 2. openEO-RuSTAC: JonaAI's back end (2025 – present)
 
@@ -30,3 +30,5 @@ openEO defines one open API so that the same Earth-observation analysis can run 
 ## Contact
 
 GitHub: https://github.com/budprat
+
+LinkedIn: https://www.linkedin.com/in/prateek-b-212a92314
