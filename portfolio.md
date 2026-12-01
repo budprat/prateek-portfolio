@@ -13,7 +13,7 @@ JonaAI turns a plain-English question into a visible openEO process graph over p
 - **Hosted product:** https://jonaai.nu-ai.org/ (sign-in required)
 - **Credits:** Prateek Budhwar and Himanshu Bhatia, co-founders.
 
-## 2. openEO-RuSTAC: JonaAI's back end (2026 – present)
+## 2. openEO-RuSTAC: JonaAI's back end (2025 – present)
 
 A Rust implementation of the openEO 1.3.0 API with 68 openEO processes, STAC-based Sentinel-2 discovery, Cloud-Optimized GeoTIFF streaming and block-parallel raster processing.
 
